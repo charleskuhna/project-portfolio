@@ -19,8 +19,27 @@
  */
 
 const PROJECTS = [
-  {
+    {
     id: "Project_1",
+    title: "lAIRinx",
+    date: "Fall 2026",
+    tags: ["Solidworks", "Preform", "Frequency"],
+    summary: "Hired by a college professor to simulate human vocal chords to let those with laryngectmys speak. Took the project from concet to prototype to be released in november 2026.",
+    cover: "images/IMG_LAIR.png",
+    overview: "A project to simulate human vocal chords for patients who have undergone a laryngectomy. The device uses biomechanical principles to generate sound and allows patients to speak. The project, starting in summer 2026, involved designing the device in SolidWorks, testing with real patients, and releasing a device to market in November 2026.",
+    howIBuiltIt: "I am unable to disclose the exact details of the project due to a non-disclosure agreement, but I can say that I was responsible for the mechanical design and simulation of the device, as well as testing and iterating on prototypes.",
+    steps: [
+      "Early concept design and simulation in SolidWorks",
+      "Prototyping and testing with real patients",
+      "Iterating on design based on feedback and test results",
+      "Finalizing design for production and release"
+    ],
+    tools: ["SolidWorks", "Preform", "Frequency Analysis", "3D Printing"],
+    photos: [],
+    links: [{ label: "Project Page", url: "https://www.craniorehab.com/LairYNX" }]
+  },
+  {
+    id: "Project_2",
     title: "Seizure Detection System",
     date: "Spring 2025",
     tags: ["Sensors", "C++", "Arduino"],
@@ -42,7 +61,7 @@ const PROJECTS = [
     ]
   },
   {
-    id: "Project_2",
+    id: "Project_3",
     title: "Electronic Jaw Rehab Device",
     date: "2025-2026",
     tags: ["PCB Design", "Data Analysis", "SolidWorks"],
@@ -58,25 +77,6 @@ const PROJECTS = [
     ],
     tools: ["SolidWorks", "Altium Designer", "3D Printing", "Strain Gauges", "Hall Effect Sensor"],
     photos: ["images/IMG_4898.jpeg", "images/IMG_4895.jpeg", "images/IMG_4896.jpeg"],
-    links: []
-  },
-  {
-    id: "Project_3",
-    title: "lAIRinx",
-    date: "Fall 2026",
-    tags: ["Solidworks", "Preform", "Frequency"],
-    summary: "Hired by a college professor to simulate human vocal chords to let those with laryngectmys speak. Took the project from concet to prototype to be released in november 2026.",
-    cover: "images/IMG_LAIR.jpeg",
-    overview: "A project to simulate human vocal chords for patients who have undergone a laryngectomy. The device uses biomechanical principles to generate sound and allows patients to speak. The project, starting in summer 2026, involved designing the device in SolidWorks, testing with real patients, and releasing a device to market in November 2026.",
-    howIBuiltIt: "I am unable to disclose the exact details of the project due to a non-disclosure agreement, but I can say that I was responsible for the mechanical design and simulation of the device, as well as testing and iterating on prototypes.",
-    steps: [
-      "Early concept design and simulation in SolidWorks",
-      "Prototyping and testing with real patients",
-      "Iterating on design based on feedback and test results",
-      "Finalizing design for production and release"
-    ],
-    tools: ["SolidWorks", "Preform", "Frequency Analysis", "3D Printing"],
-    photos: [],
     links: []
   }
 ];
